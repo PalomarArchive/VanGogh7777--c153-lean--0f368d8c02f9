@@ -1,0 +1,387 @@
+name = "C153OriginalParityPair"
+version = "0.1.0"
+defaultTargets = ["Solution"]
+requiresModuleSystem = true
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "LeanPool.FixedTargetFourierLimits.FiniteSampleCH"
+
+[[lean_lib]]
+name = "LeanPool.FixedTargetFourierLimits.FiniteSampleResidual"
+
+[[lean_lib]]
+name = "LeanPool.FixedTargetFourierLimits.PhysicalSpectralBound"
+
+[[lean_lib]]
+name = "LeanPool.FixedTargetFourierLimits.Uniformization"
+
+[[lean_lib]]
+name = "LeanPool.FixedTargetFourierLimits.NearbyEigenvalue"
+
+[[lean_lib]]
+name = "LeanPool.FixedTargetFourierLimits.ExpSpectralMapping"
+
+[[lean_lib]]
+name = "LeanPool.FixedTargetFourierLimits.CyclicQuotient"
+
+[[lean_lib]]
+name = "LeanPool.FixedTargetFourierLimits.FlowCycles"
+
+[[lean_lib]]
+name = "LeanPool.FixedTargetFourierLimits.CycleEnergy"
+
+[[lean_lib]]
+name = "LeanPool.FixedTargetFourierLimits.FlowSector"
+
+[[lean_lib]]
+name = "LeanPool.FixedTargetFourierLimits.Cemetery"
+
+[[lean_lib]]
+name = "LeanPool.FixedTargetFourierLimits.GeneratorSector"
+
+[[lean_lib]]
+name = "LeanPool.FixedTargetFourierLimits.QuotientSector"
+
+[[lean_lib]]
+name = "LeanPool.FixedTargetFourierLimits.PhysicalEndpointLaw"
+
+[[lean_lib]]
+name = "LeanPool.FixedTargetFourierLimits.EndpointFourierJoin"
+
+[[lean_lib]]
+name = "LeanPool.FixedTargetFourierLimits.PMFFourierRecursion"
+
+[[lean_lib]]
+name = "LeanPool.FixedTargetFourierLimits.PhysicalTimeK"
+
+[[lean_lib]]
+name = "LeanPool.FixedTargetFourierLimits.AnnularLogLift"
+
+[[lean_lib]]
+name = "LeanPool.FixedTargetFourierLimits.WindingPolyObstruction"
+
+[[lean_lib]]
+name = "LeanPool.FixedTargetFourierLimits.TVBinomial"
+
+[[lean_lib]]
+name = "LeanPool.FixedTargetFourierLimits.TVScoreMoments"
+
+[[lean_lib]]
+name = "LeanPool.FixedTargetFourierLimits.C153IntegerSmoothing"
+
+[[lean_lib]]
+name = "LeanPool.FixedTargetFourierLimits.TVSecondDifference"
+
+[[lean_lib]]
+name = "LeanPool.FixedTargetFourierLimits.C153PoissonSmoothing"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.ThreeStateC1"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.ThreeStateRatePartition"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.GlobalT5Relabel"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.GlobalT5Padding"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.ThreeStateMinorCoefficient"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.ThreeStateSpectralBranch"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.AnnularPhaseTopology"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.AnalyticExponentialWinding"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.AnalyticParityWinding"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.BoundedPhysicalAnalytic"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.BoundedPhysicalData"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.BoundedPhysicalFloor"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.RegularTwoState"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.RegularSchurAlgebra"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.RegularFastSlowCoordinates"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.RegularFastSlowFlow"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.RegularFastSlowKernels"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.RegularFastSlowSlowKernel"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.RegularFastSlowCoupled"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.RegularFastSlowEstimate"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.RegularFastSlowErrors"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.RegularFastSlowLimit"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.RegularFastSlowPhysical"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.BoundedLostMassCoordinates"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.RegularPhysicalLimit"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.RegularFastSlowObstruction"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.BoundedLostMassLimits"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.BoundedLostMassPositive"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.BoundedLostMassBranch"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.BoundedPositiveExitGeometry"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.BoundedPositiveExitBranch"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.FastPairC6Denominator"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.FastPairC6Harmonics"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.FastPairC6Bounds"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.FastPairC6Laurent"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.FastPairC6CompactData"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.FastPairC6Limit"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.FastPairC6Regular"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.FastPairC6Analytic"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.MovingC3Harmonics"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.MovingC3Freeze"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.MovingC3ParityData"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.MovingC3Signed"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.MovingC3Transfer"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.MovingC3Samples"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.MovingC3Regime"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.MovingC3EndpointBase"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.MovingC3EndpointAnalytic"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.MovingC3Conclusion"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.GlobalT5Partition"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.ThreeState.GlobalT5Floor"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153FastConditionalWeights"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153FiniteWords"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153FastTriples"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153BlockWords"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153ConditionalMix"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153ParityStretch"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153IntegerBinomial"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153FastSmoothingAverage"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153PositiveMix"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153ResetLaw"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153ActualFastSmoothing"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153MarkedResetMatrix"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153FastUniformization"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153D1"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153SlowPhysical"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153SlowPoissonMoments"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153SlowIndependent"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153SlowRateStats"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153SlowMass"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153StepTwo"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153CenteredParity"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153D4"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153FirstD8"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153DefectConv"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153FastResetKernel"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153FastPoissonKernel"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153ConditionalFastDefect"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153ConvolutionRing"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153SlowBernoulli"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153SlowBernoulliPower"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153D8Upper"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153JointPhysical"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153Eq20"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153FourStateStationary"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153PhysicalSpectra"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153PhysicalAmplitude"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153PhysicalCurvature"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153PhysicalMovingWitness"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153Eq21Witness"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153Eq21"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153NegativeParity"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153CircleFast"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153CircleSlow"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153CircleGap"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153PhysicalWinding"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.FourState.C153Theorem6Original"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.Model"
+
+[[lean_lib]]
+name = "LeanPool.ThreeFourStateParity.Results"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Audit"

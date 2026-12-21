@@ -1,0 +1,46 @@
+version: v0.4
+project:
+  name: The three-state parity obstruction and sharp stationary four-state boundary
+  description: >-
+    For a range-one Markov model with up to three hidden phases and fixed strictly
+    negative first-sample parity, the maximum of its second- and third-sample
+    full-circle Fourier defects has a positive lower bound. For the original
+    stationary four-state construction, the same physical law has winding one,
+    a shrinking positive modulus gap, the stated parity limit, and matching
+    asymptotic total-variation bounds against the powers of its time-one law.
+  authors: [Mark Gladden]
+  responsible_maintainers:
+  - name: Mark Gladden
+    github: VanGogh7777
+  license: Apache-2.0
+classification:
+  arxiv: [math.PR]
+  msc2020: ["60J27", "60J10"]
+sources:
+- type: paper
+  title: "Finite hidden memory in autonomous Markov simulation: topological obstructions and approximation bounds"
+  authors: [Mark Gladden]
+  id: sha256:f9a6f5930f6404bdd791b80e45d826cf21d1ffbdc49f581bffa5b0617e336809
+  url: https://github.com/VanGogh7777/c153-lean/blob/7a195afa1fa9840493b433cc5f1a84776993ab9d/targets/paper/c153_manuscript_v0_11_finaldraft.pdf
+  location: v0.11, Sections 5.3 and 5.4, Theorems 5 and 6 and equations (19)–(22)
+  relationship: formalizes
+  note: Theorem 6 uses the original stationary four-state construction.
+status:
+  scope: Original Theorems 5 and 6. The optional Poisson parity adjustment is outside this selection.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [Classical.choice, Quot.sound, propext]
+  main_results:
+  - declaration: C153.JointVenue.theorem_five
+    file: Solution.lean
+    comparator_config: comparator.json
+  - declaration: C153.JointVenue.theorem_six
+    file: Solution.lean
+    comparator_config: comparator.json
+automation:
+  methods:
+  - method: other
+  notes: AI-assisted formalization and validation under Mark Gladden's direction.
+review:
+  status: mechanical-only
+  notes: The local protected Comparator and separate kernel checks passed on the frozen inputs.
